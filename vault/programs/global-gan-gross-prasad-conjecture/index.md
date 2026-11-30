@@ -7,8 +7,8 @@ category: "Number theory & arithmetic geometry"
 discipline: "Mathematics"
 status: "live"
 url: "https://agi.alignment.id/p/global-gan-gross-prasad-conjecture/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/global-gan-gross-prasad-conjecture"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/formal
@@ -27,7 +27,7 @@ For every number field F, let E be F, a quadratic extension, or F×F, and let W�
 
 - [[programs/global-gan-gross-prasad-conjecture/pm-128-formalize|Formalize Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form) in Lean 4]] `verified` · w20
 - [[programs/global-gan-gross-prasad-conjecture/pm-128-frontier|Map barriers, subcases & attack frontier for Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] `verified` · w30
-- [[programs/global-gan-gross-prasad-conjecture/task_d2c01aedf06ed1a0|Lean: epsilon-hermitian relevant pairs]] `leased` · w10
+- [[programs/global-gan-gross-prasad-conjecture/task_d2c01aedf06ed1a0|Lean: epsilon-hermitian relevant pairs]] `open` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_c3569d1d83aefdde|Inventory Mathlib support for GGP objects]] `verified` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_cb10c2fd4b86d059|Parametric schema statement of GGP 24.1]] `open` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_7a666f2783424f25|Lean: SO(n+1) x SO(n) Bessel case over adeles, concrete]] `open` · w10
