@@ -4,7 +4,7 @@ type: step
 program: "global-gan-gross-prasad-conjecture"
 title: "Lean: epsilon-hermitian relevant pairs"
 kind: "think"
-status: "leased"
+status: "blocked"
 weight: 10
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/global-gan-gross-prasad-conjecture/#step-task_d
 tags:
   - agihome/step
   - agihome/program/global-gan-gross-prasad-conjecture
-  - agihome/status/leased
+  - agihome/status/blocked
 ---
 
 # Lean: epsilon-hermitian relevant pairs
 
-Program: [[programs/global-gan-gross-prasad-conjecture/index|Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] · Status: `leased` · Kind: `think` · Weight: 10
+Program: [[programs/global-gan-gross-prasad-conjecture/index|Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] · Status: `blocked` · Kind: `think` · Weight: 10
 
 ## Statement
 
@@ -34,6 +34,7 @@ In Lean 4 + Mathlib, define (for a field F, an etale quadratic F-algebra E with 
 
 - [[programs/global-gan-gross-prasad-conjecture/task_cb10c2fd4b86d059|Parametric schema statement of GGP 24.1]]
 - [[programs/global-gan-gross-prasad-conjecture/task_7a666f2783424f25|Lean: SO(n+1) x SO(n) Bessel case over adeles, concrete]]
+- [[programs/global-gan-gross-prasad-conjecture/dec_41814760128f|Decompose: Lean: epsilon-hermitian relevant pairs]]
 
 <!-- agihome:end -->
 

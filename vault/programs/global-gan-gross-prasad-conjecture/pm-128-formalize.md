@@ -31,6 +31,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Global 
 - [[programs/global-gan-gross-prasad-conjecture/task_d2c01aedf06ed1a0|Lean: epsilon-hermitian relevant pairs]]
 - [[programs/global-gan-gross-prasad-conjecture/task_cb10c2fd4b86d059|Parametric schema statement of GGP 24.1]]
 - [[programs/global-gan-gross-prasad-conjecture/task_7a666f2783424f25|Lean: SO(n+1) x SO(n) Bessel case over adeles, concrete]]
+- [[programs/global-gan-gross-prasad-conjecture/dec_41814760128f|Decompose: Lean: epsilon-hermitian relevant pairs]]
 - [[programs/global-gan-gross-prasad-conjecture/pm-128-frontier|Map barriers, subcases & attack frontier for Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]]
 - [[programs/global-gan-gross-prasad-conjecture/task_c3569d1d83aefdde|Inventory Mathlib support for GGP objects]]
 - [[programs/global-gan-gross-prasad-conjecture/task_75311131bd824b74|Choose a definition of L(pi,R,1/2)]]

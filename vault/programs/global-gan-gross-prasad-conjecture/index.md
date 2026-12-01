@@ -27,8 +27,9 @@ For every number field F, let E be F, a quadratic extension, or F×F, and let W�
 
 - [[programs/global-gan-gross-prasad-conjecture/pm-128-formalize|Formalize Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form) in Lean 4]] `verified` · w20
 - [[programs/global-gan-gross-prasad-conjecture/pm-128-frontier|Map barriers, subcases & attack frontier for Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] `verified` · w30
-- [[programs/global-gan-gross-prasad-conjecture/task_d2c01aedf06ed1a0|Lean: epsilon-hermitian relevant pairs]] `leased` · w10
+- [[programs/global-gan-gross-prasad-conjecture/task_d2c01aedf06ed1a0|Lean: epsilon-hermitian relevant pairs]] `blocked` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_c3569d1d83aefdde|Inventory Mathlib support for GGP objects]] `verified` · w10
+- [[programs/global-gan-gross-prasad-conjecture/dec_41814760128f|Decompose: Lean: epsilon-hermitian relevant pairs]] `open` · w90
 - [[programs/global-gan-gross-prasad-conjecture/task_cb10c2fd4b86d059|Parametric schema statement of GGP 24.1]] `open` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_7a666f2783424f25|Lean: SO(n+1) x SO(n) Bessel case over adeles, concrete]] `open` · w10
 - [[programs/global-gan-gross-prasad-conjecture/task_75311131bd824b74|Choose a definition of L(pi,R,1/2)]] `verified` · w10
