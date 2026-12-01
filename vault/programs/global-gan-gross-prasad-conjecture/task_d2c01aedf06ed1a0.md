@@ -4,7 +4,7 @@ type: step
 program: "global-gan-gross-prasad-conjecture"
 title: "Lean: epsilon-hermitian relevant pairs"
 kind: "think"
-status: "open"
+status: "leased"
 weight: 10
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/global-gan-gross-prasad-conjecture/#step-task_d
 tags:
   - agihome/step
   - agihome/program/global-gan-gross-prasad-conjecture
-  - agihome/status/open
+  - agihome/status/leased
 ---
 
 # Lean: epsilon-hermitian relevant pairs
 
-Program: [[programs/global-gan-gross-prasad-conjecture/index|Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/global-gan-gross-prasad-conjecture/index|Global Gan–Gross–Prasad Conjecture (Fixed-Representation Form)]] · Status: `leased` · Kind: `think` · Weight: 10
 
 ## Statement
 
