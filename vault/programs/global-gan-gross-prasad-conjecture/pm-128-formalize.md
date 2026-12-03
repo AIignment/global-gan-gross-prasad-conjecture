@@ -6,7 +6,7 @@ title: "Formalize Global Gan–Gross–Prasad Conjecture (Fixed-Representation F
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 9
+downstream: 10
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/global-gan-gross-prasad-conjecture/#step-pm-128-formalize"
